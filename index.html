@@ -3,6 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self'; img-src 'self' data: https://i.ytimg.com https://www.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com https://www.google.com; form-action https://wa.me https://api.whatsapp.com https://web.whatsapp.com; base-uri 'self'; object-src 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Jeito de Cozinha</title>
     <meta
       content="Jeito de Cozinha - Leve jeito na cozinha. Utensílios domésticos, panelas, bulês, xícaras, chaleiras e uma grande variedade de opções."
@@ -44,1168 +49,682 @@
       name="description"
       content="Ofertas de Utensílios de Cozinha das melhores marcas e com ótimos descontos é na Jeito de Cozinha. Compra segura e entrega rápida. Confira!"
     />
+    <meta name="theme-color" content="#151311" />
 
     <!-- Favicons -->
     <link href="assets/img/favicon.png" rel="icon" />
     <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
-    <!-- Google Fonts -->
-    <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-      rel="stylesheet"
-    />
-    <!-- Vendor CSS Files -->
-    <link
-      href="assets/vendor/bootstrap/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet" />
-    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
-    <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet" />
-    <link
-      href="assets/vendor/owl.carousel/assets/owl.carousel.min.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/venobox/venobox.css" rel="stylesheet" />
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
-    <!-- Template Main CSS File -->
-    <link href="assets/css/style.css" rel="stylesheet" />
-    <!-- =======================================================
-         * Template Name: Jeito de Cozinha - v1.1.0
-         * Template URL: https://www.jeitodecozinha.com.br
-         * Author: FG Balestrin
-         * License: https://jeitodecozinha.com.br
-         ======================================================== -->
+    <!-- Fonts (self-hosted) + estilo -->
+    <link rel="preload" href="assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" type="image/webp" href="assets/img/web/capa-ilustracao-1211.webp" imagesrcset="assets/img/web/capa-ilustracao-800.webp 800w, assets/img/web/capa-ilustracao-1211.webp 1211w" imagesizes="(min-width: 64em) 58vw, 100vw" />
+    <link href="assets/css/site.css" rel="stylesheet" />
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script
       async
       src="https://www.googletagmanager.com/gtag/js?id=UA-174473636-1"
     ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-
-      gtag("config", "UA-174473636-1");
-    </script>
+    <script src="assets/js/boot.js"></script>
+    <script src="assets/js/site.js" defer></script>
   </head>
   <body>
-    <!-- ======= Top Bar ======= -->
-    <div id="topbar" class="d-flex align-items-center fixed-top improved-topbar">
-      <div class="container d-flex justify-content-between">
-        <div class="contact-info">
-          <a href="https://www.instagram.com/jeitodecozinha" class="instagram" title="Instagram">
-            <i class="icofont-instagram"></i>
-          </a>
-          <a href="https://www.facebook.com/jeitodecozinha" class="facebook" title="Facebook">
-            <i class="icofont-facebook"></i>
-          </a>
-          <a href="https://api.whatsapp.com/send?phone=5549999824496&amp;text=Entre em Contato com a loja Jeito de Cozinha" class="whatsapp" title="WhatsApp">
-            <i class="icofont-whatsapp"></i> (49) 3246-2264
-          </a>
-        </div>
-        <div class="working-hours d-none d-lg-block">
-          <i class="icofont-clock-time icofont-rotate-180"></i>
-          <span>Seg-Sex: 07:30 AM - 19:00 PM</span>
-        </div>
-      </div>
-    </div>
+    <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m3 11 19-9-9 19-2-8-8-2z"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.52.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5Z"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="m5 12 7-7 7 7M12 19V5"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-seal" viewBox="0 0 200 200"><path fill="currentColor" d="M100.00 4.50 A10.20 10.20 0 0 1 119.86 6.59 A10.20 10.20 0 0 1 138.84 12.76 A10.20 10.20 0 0 1 156.13 22.74 A10.20 10.20 0 0 1 170.97 36.10 A10.20 10.20 0 0 1 182.71 52.25 A10.20 10.20 0 0 1 190.83 70.49 A10.20 10.20 0 0 1 194.98 90.02 A10.20 10.20 0 0 1 194.98 109.98 A10.20 10.20 0 0 1 190.83 129.51 A10.20 10.20 0 0 1 182.71 147.75 A10.20 10.20 0 0 1 170.97 163.90 A10.20 10.20 0 0 1 156.13 177.26 A10.20 10.20 0 0 1 138.84 187.24 A10.20 10.20 0 0 1 119.86 193.41 A10.20 10.20 0 0 1 100.00 195.50 A10.20 10.20 0 0 1 80.14 193.41 A10.20 10.20 0 0 1 61.16 187.24 A10.20 10.20 0 0 1 43.87 177.26 A10.20 10.20 0 0 1 29.03 163.90 A10.20 10.20 0 0 1 17.29 147.75 A10.20 10.20 0 0 1 9.17 129.51 A10.20 10.20 0 0 1 5.02 109.98 A10.20 10.20 0 0 1 5.02 90.02 A10.20 10.20 0 0 1 9.17 70.49 A10.20 10.20 0 0 1 17.29 52.25 A10.20 10.20 0 0 1 29.03 36.10 A10.20 10.20 0 0 1 43.87 22.74 A10.20 10.20 0 0 1 61.16 12.76 A10.20 10.20 0 0 1 80.14 6.59 A10.20 10.20 0 0 1 100.00 4.50Z"/></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
     <!-- ======= Header ======= -->
-    <header id="header" class="fixed-top">
-      <div class="container d-flex align-items-center">
-        <h1 class="logo mr-auto"><a href="index.html">Jeito de Cozinha</a></h1>
-        <!-- Uncomment below if you prefer to use an image logo -->
-        <!-- <a href="index.html" class="logo mr-auto"><img src="assets/img/JeitodeCozinha_logo.png" alt="" class="img-fluid"></a> -->
-        <nav class="nav-menu d-none d-lg-block">
+    <header id="header" class="site-header">
+      <div class="wrap header-bar">
+        <a href="index.html" class="brand" aria-label="Jeito de Cozinha, página inicial">
+          <img src="assets/img/web/selo-160.webp" width="44" height="44" alt="" />
+          <span class="brand-name">Jeito de Cozinha</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
           <ul>
-            <li class="active"><a href="index.html">Home</a></li>
             <li><a href="#about">Sobre</a></li>
             <li><a href="#menu">Marcas</a></li>
             <li><a href="#gallery">Produtos</a></li>
             <li><a href="#specials">Receitas</a></li>
-            <!-- <li><a href="#events">Vídeos</a></li> -->
             <li><a href="#testimonials">Promoções</a></li>
             <li><a href="#contact">Localização</a></li>
-            <li class="book-a-table text-center">
-              <a href="#book-a-table">Entre em Contato</a>
-            </li>
+            <li><a href="#book-a-table">Contato</a></li>
           </ul>
         </nav>
-        <!-- .nav-menu -->
+        <a
+          class="btn btn-ink btn-sm header-cta"
+          href="https://wa.me/5549999824496?text=Ol%C3%A1!%20Entre%20em%20contato%20com%20a%20loja%20Jeito%20de%20Cozinha."
+          target="_blank"
+          rel="noopener"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+          <span>WhatsApp</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg>
+          <span class="visually-hidden">Abrir menu</span>
+        </button>
       </div>
     </header>
-    <!-- End Header -->
 
-    <!-- ======= Hero Section ======= -->
-    <section id="hero" class="d-flex align-items-center">
-      <div
-        class="container position-relative text-center text-lg-left"
-        data-aos="zoom-in"
-        data-aos-delay="100"
-      >
-        <div class="row">
-          <div class="col-lg-8">
-            <h1>Bem Vindo a <span>Jeito de Cozinha</span></h1>
-            <h2>Levando Jeito na Cozinha por mais de 40 anos!</h2>
-            <div class="btns">
-              <a href="#menu" class="btn-menu animated fadeInUp scrollto"
-                >Nossas Marcas</a
-              >
-              <a
-                href="#book-a-table"
-                class="btn-book animated fadeInUp scrollto"
-                >Entre em Contato</a
-              >
-            </div>
-          </div>
-          <div
-            class="col-lg-4 d-flex align-items-center justify-content-center"
-            data-aos="zoom-in"
-            data-aos-delay="200"
-          >
-            <a
-              href="https://youtu.be/7YcV8JXEnEA"
-              class="venobox play-btn"
-              data-vbtype="video"
-              data-autoplay="true"
-            ></a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- End Hero -->
     <main id="main">
-      <!-- ======= About Section ======= -->
-      <section id="about" class="about">
-        <div class="container" data-aos="fade-up">
-          <div class="row">
-            <div
-              class="col-lg-6 order-1 order-lg-2"
-              data-aos="zoom-in"
-              data-aos-delay="100"
+      <!-- ======= Hero ======= -->
+      <section id="hero" class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title" class="hero-title">
+              O primeiro mercado de <mark>Fraiburgo</mark>.
+            </h1>
+            <p class="hero-lead">
+              Bem-vindo ao <strong>Jeito de Cozinha</strong>: levando jeito na
+              cozinha por mais de 40 anos, com panelas, utensílios e tudo o que
+              a sua receita pede.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="btn btn-ink"
+                href="https://wa.me/5549999824496?text=Ol%C3%A1!%20Entre%20em%20contato%20com%20a%20loja%20Jeito%20de%20Cozinha."
+                target="_blank"
+                rel="noopener"
+              >
+                <svg class="icon icon-yellow" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                Chamar no WhatsApp
+              </a>
+              <a class="btn btn-line" href="#menu">Nossas marcas</a>
+              <a
+                class="video-link"
+                href="https://youtu.be/7YcV8JXEnEA"
+                data-video="7YcV8JXEnEA"
+                data-video-title="Jeito de Cozinha: conheça a loja"
+              >
+                <span class="video-link-disc" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span>
+                Assista ao vídeo
+              </a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <img
+              class="hero-illustration"
+              src="assets/img/web/capa-ilustracao-1211.webp"
+              srcset="assets/img/web/capa-ilustracao-800.webp 800w, assets/img/web/capa-ilustracao-1211.webp 1211w"
+              sizes="(min-width: 64em) 58vw, 100vw"
+              width="1211"
+              height="678"
+              alt="Selo Jeito de Cozinha Mercado cercado por ilustrações coloridas de frutas, queijos, talheres e taças"
+              fetchpriority="high"
+            />
+            <div class="since-stamp" aria-hidden="true">
+              <svg class="since-ring" viewBox="0 0 200 200">
+                <use href="#i-seal" />
+                <defs><path id="ring-path" d="M100 100 m-66 0 a66 66 0 1 1 132 0 a66 66 0 1 1 -132 0" /></defs>
+                <text><textPath href="#ring-path" startOffset="0">FRAIBURGO · SANTA CATARINA · FRAIBURGO · SANTA CATARINA ·</textPath></text>
+              </svg>
+              <span class="since-core"><small>desde</small>1973</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Faixa de serviço: aberto agora, horário, endereço, telefone -->
+        <div class="service-strip">
+          <div class="wrap service-grid">
+            <p class="service-item service-status" data-open-status>
+              <svg class="icon" aria-hidden="true"><use href="#i-clock" /></svg>
+              <span>
+                <strong data-status-label>Seg a Sex 07h30–19h</strong>
+                <span data-status-detail>Sábado 07h30–12h</span>
+              </span>
+            </p>
+            <p class="service-item">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>
+              <span>
+                <strong>Rua Padre Biággio Simonetti, 671</strong>
+                <span>Fraiburgo – SC</span>
+              </span>
+            </p>
+            <p class="service-item">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+              <span>
+                <strong><a href="tel:+554932462264">(49) 3246-2264</a></strong>
+                <span>Telefone da loja</span>
+              </span>
+            </p>
+            <a
+              class="btn btn-yellow btn-sm service-route"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Padre%20Bi%C3%A1ggio%20Simonetti%2C%20671%2C%20Fraiburgo%20-%20SC"
+              target="_blank"
+              rel="noopener"
             >
-              <div class="about-img">
-                <img src="assets/img/about2.jpg" alt="" />
-              </div>
-            </div>
-            <div class="col-lg-6 pt-4 pt-lg-0 order-2 order-lg-1 content">
-              <h3>
-                Desde 1973, transformando lares com inovação e qualidade.
-              </h3>
-              <p class="font-italic">
-                No Jeito de Cozinha, unimos tradição e modernidade para oferecer
-                produtos que fazem a diferença no seu dia a dia. Nossa missão é
-                levar praticidade e estilo para sua casa, sempre com um toque de
-                responsabilidade social.
-              </p>
-              <ul>
-                <li>
-                  <i class="icofont-check-circled"></i> Produtos de excelência
-                </li>
-                <li>
-                  <i class="icofont-check-circled"></i> Confiança que se constrói
-                </li>
-                <li>
-                  <i class="icofont-check-circled"></i> Clientes sempre em primeiro lugar
-                </li>
-              </ul>
-              <p>
-                Nosso compromisso é com você! Trabalhamos com dedicação para
-                oferecer soluções que encantam e atendem às suas necessidades,
-                valorizando cada cliente e cada história que construímos juntos.
-              </p>
-            </div>
+              <svg class="icon" aria-hidden="true"><use href="#i-route" /></svg>
+              Como chegar
+            </a>
           </div>
         </div>
       </section>
-      <!-- End About Section -->
-      <!-- ======= Why Us Section ======= -->
-      <section id="why-us" class="why-us">
-        <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>Por que nós</h2>
-            <p>Por que escolher nossos Produtos</p>
-          </div>
-          <div class="row">
-            <div class="col-lg-4">
-              <div class="box" data-aos="zoom-in" data-aos-delay="100">
-                <span>01</span>
-                <h4>Qualidade</h4>
-                <p>
-                  Nossos produtos cumprem os requisitos de qualidade e estão em
-                  conformidade com as normas estabelecidas pelo mercado.
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="box" data-aos="zoom-in" data-aos-delay="200">
-                <span>02</span>
-                <h4>Atendimento</h4>
-                <p>
-                  Tratamos nossos clientes com carinho e respeito. A sua
-                  satisfação é o nosso principal objetivo.
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="box" data-aos="zoom-in" data-aos-delay="300">
-                <span>03</span>
-                <h4>Preço Acessível</h4>
-                <p>
-                  Permanentemente buscamos os melhores preços e fornecedores
-                  para oferecer produtos a um preço justo e competitivo.
-                </p>
-              </div>
-            </div>
+
+      <!-- ======= About ======= -->
+      <section id="about" class="section about" aria-labelledby="about-title">
+        <div class="wrap about-grid">
+          <figure class="about-photo">
+            <picture>
+              <source
+                type="image/avif"
+                srcset="assets/img/web/fachada-800.avif 800w, assets/img/web/fachada-1200.avif 1200w, assets/img/web/fachada-1569.avif 1569w"
+                sizes="(min-width: 64em) 40vw, 100vw"
+              />
+              <img
+                src="assets/img/web/fachada-1200.webp"
+                srcset="assets/img/web/fachada-800.webp 800w, assets/img/web/fachada-1200.webp 1200w, assets/img/web/fachada-1569.webp 1569w"
+                sizes="(min-width: 64em) 40vw, 100vw"
+                width="1569"
+                height="1002"
+                loading="lazy"
+                decoding="async"
+                alt="Fachada do Jeito de Cozinha Mercado na esquina, com letreiro preto e amarelo, vitrines iluminadas e vasos de plantas na calçada"
+              />
+            </picture>
+            <figcaption>
+              “Você está diante do primeiro mercado de Fraiburgo. Uma história
+              que teve início em 1973.” <span>Cartaz da nossa vitrine</span>
+            </figcaption>
+          </figure>
+          <div class="about-copy">
+            <h2 id="about-title" class="section-title">
+              Desde 1973, transformando lares com inovação e qualidade.
+            </h2>
+            <p class="about-lead">
+              No Jeito de Cozinha, unimos tradição e modernidade para oferecer
+              produtos que fazem a diferença no seu dia a dia. Nossa missão é
+              levar praticidade e estilo para sua casa, sempre com um toque de
+              responsabilidade social.
+            </p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Produtos de excelência</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Confiança que se constrói</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>Clientes sempre em primeiro lugar</li>
+            </ul>
+            <p>
+              Nosso compromisso é com você! Trabalhamos com dedicação para
+              oferecer soluções que encantam e atendem às suas necessidades,
+              valorizando cada cliente e cada história que construímos juntos.
+            </p>
           </div>
         </div>
       </section>
-      <!-- End Why Us Section -->
-      <!-- ======= Menu Section ======= -->
-      <section id="menu" class="menu section-bg">
-        <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>Confira</h2>
-            <p>As Marcas</p>
-          </div>
-          <div class="row" data-aos="fade-up" data-aos-delay="100">
-            <div class="col-lg-12 d-flex justify-content-center">
-              <ul id="menu-flters">
-                <li data-filter="*" class="filter-active">Todos</li>
-                <li data-filter=".filter-starters">Ceraflame</li>
-                <li data-filter=".filter-salads">Oxford</li>
-                <li data-filter=".filter-specialty">MOR</li>
-              </ul>
+
+      <!-- ======= Why Us ======= -->
+      <section id="why-us" class="section why-us" aria-labelledby="why-title">
+        <div class="wrap">
+          <h2 id="why-title" class="section-title">Por que escolher nossos produtos</h2>
+          <dl class="reasons">
+            <div class="reason">
+              <dt>Qualidade</dt>
+              <dd>
+                Nossos produtos cumprem os requisitos de qualidade e estão em
+                conformidade com as normas estabelecidas pelo mercado.
+              </dd>
             </div>
-          </div>
-          <div
-            class="row menu-container"
-            data-aos="fade-up"
-            data-aos-delay="200"
-          >
-            <div class="col-lg-6 menu-item filter-starters">
-              <img
-                src="assets/img/menu/premiere_colonia.jpg"
-                class="menu-img"
-                alt=""
-              />
-              <div class="menu-content">
-                <a href="#">Linha Premiere DUO</a><span> </span>
-              </div>
-              <div class="menu-ingredients">
-                Caçarolas, Chaleira Colonial e Frigideira sem tampa
-              </div>
+            <div class="reason">
+              <dt>Atendimento</dt>
+              <dd>
+                Tratamos nossos clientes com carinho e respeito. A sua
+                satisfação é o nosso principal objetivo.
+              </dd>
             </div>
-            <div class="col-lg-6 menu-item filter-specialty">
-              <img
-                src="assets/img/menu/caixatermica.jpg"
-                class="menu-img"
-                alt=""
-              />
-              <div class="menu-content">
-                <a href="#">Caixas térmicas</a><span> </span>
-              </div>
-              <div class="menu-ingredients">
-                Caixas térmicas, vários Litros.
-              </div>
+            <div class="reason">
+              <dt>Preço acessível</dt>
+              <dd>
+                Permanentemente buscamos os melhores preços e fornecedores para
+                oferecer produtos a um preço justo e competitivo.
+              </dd>
             </div>
-            <div class="col-lg-6 menu-item filter-starters">
-              <img
-                src="assets/img/menu/CONJUNTO-PREMIERE.jpg"
-                class="menu-img"
-                alt=""
-              />
-              <div class="menu-content">
-                <a href="#">Linha Premiere DUO+</a><span> </span>
-              </div>
-              <div class="menu-ingredients">
-                Caçarolas e Frigideira com tampa
-              </div>
-            </div>
-            <div class="col-lg-6 menu-item filter-salads">
-              <img src="assets/img/menu/pratos.jpg" class="menu-img" alt="" />
-              <div class="menu-content">
-                <a href="#">Pratos de Porcenalas</a><span> </span>
-              </div>
-              <div class="menu-ingredients">Pratos de Porcelanas</div>
-            </div>
-            <div class="col-lg-6 menu-item filter-specialty">
-              <img src="assets/img/menu/Garrafa.jpg" class="menu-img" alt="" />
-              <div class="menu-content">
-                <a href="#">Garrafas Térmicas</a><span> </span>
-              </div>
-              <div class="menu-ingredients">
-                Vários modelos de Garrafas Térmicas
-              </div>
-            </div>
-            <div class="col-lg-6 menu-item filter-starters">
-              <img
-                src="assets/img/menu/moquequeira.jpg"
-                class="menu-img"
-                alt=""
-              />
-              <div class="menu-content">
-                <a href="#">Moquequeira</a><span> </span>
-              </div>
-              <div class="menu-ingredients">Moquequeira</div>
-            </div>
-            <div class="col-lg-6 menu-item filter-salads">
-              <img src="assets/img/menu/canecas.jpg" class="menu-img" alt="" />
-              <div class="menu-content">
-                <a href="#">Canecas de Porcelanas</a><span> </span>
-              </div>
-              <div class="menu-ingredients">Canecas de Porcelanas</div>
-            </div>
-            <div class="col-lg-6 menu-item filter-salads">
-              <img src="assets/img/menu/Cumbucas.jpg" class="menu-img" alt="" />
-              <div class="menu-content">
-                <a href="#">Cumbucas</a><span> </span>
-              </div>
-              <div class="menu-ingredients">Cumbucas de Porcenalas</div>
-            </div>
-            <div class="col-lg-6 menu-item filter-specialty">
-              <img
-                src="assets/img/menu/LinhaChurrasco.jpg"
-                class="menu-img"
-                alt=""
-              />
-              <div class="menu-content">
-                <a href="#">Linha Churrasco</a><span> </span>
-              </div>
-              <div class="menu-ingredients">
-                Linha para Churrasco, espetos, grelhas, tabuas de carnes.
-              </div>
-            </div>
-          </div>
+          </dl>
         </div>
       </section>
-      <!-- End Menu Section -->
-      <!-- ======= Gallery Section ======= -->
-      <section id="gallery" class="gallery">
-        <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>Galerias</h2>
-            <p>Nossos produtos</p>
+
+      <!-- ======= Brands ======= -->
+      <section id="menu" class="section brands" aria-labelledby="brands-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="brands-title" class="section-title">Confira as marcas</h2>
+            <div class="filters" role="group" aria-label="Filtrar por marca" data-filters hidden>
+              <button type="button" class="chip" aria-pressed="true" data-filter="*">Todos</button>
+              <button type="button" class="chip" aria-pressed="false" data-filter="ceraflame">Ceraflame</button>
+              <button type="button" class="chip" aria-pressed="false" data-filter="oxford">Oxford</button>
+              <button type="button" class="chip" aria-pressed="false" data-filter="mor">MOR</button>
+            </div>
           </div>
+          <ul class="catalog" data-catalog>
+            <li class="catalog-item" data-brand="ceraflame">
+              <div class="catalog-media"><img src="assets/img/web/marca-premiere_colonia.webp" width="720" height="540" loading="lazy" alt="Linha Premiere DUO da Ceraflame" /></div>
+              <div>
+                <span class="tag">Ceraflame</span>
+                <h3>Linha Premiere DUO</h3>
+                <p>Caçarolas, Chaleira Colonial e Frigideira sem tampa</p>
+              </div>
+            </li>
+            <li class="catalog-item" data-brand="mor">
+              <div class="catalog-media"><img src="assets/img/web/marca-caixatermica.webp" width="720" height="540" loading="lazy" alt="Caixas térmicas MOR" /></div>
+              <div>
+                <span class="tag">MOR</span>
+                <h3>Caixas térmicas</h3>
+                <p>Caixas térmicas, vários Litros.</p>
+              </div>
+            </li>
+            <li class="catalog-item" data-brand="ceraflame">
+              <div class="catalog-media"><img src="assets/img/web/marca-conjunto-premiere.webp" width="720" height="540" loading="lazy" alt="Conjunto Linha Premiere DUO+ da Ceraflame" /></div>
+              <div>
+                <span class="tag">Ceraflame</span>
+                <h3>Linha Premiere DUO+</h3>
+                <p>Caçarolas e Frigideira com tampa</p>
+              </div>
+            </li>
+            <li class="catalog-item" data-brand="oxford">
+              <div class="catalog-media"><img src="assets/img/web/marca-pratos.webp" width="720" height="540" loading="lazy" alt="Pratos de porcelana Oxford" /></div>
+              <div>
+                <span class="tag">Oxford</span>
+                <h3>Pratos de Porcelanas</h3>
+                <p>Pratos de Porcelanas</p>
+              </div>
+            </li>
+            <li class="catalog-item" data-brand="mor">
+              <div class="catalog-media"><img src="assets/img/web/marca-garrafa.webp" width="720" height="540" loading="lazy" alt="Garrafa térmica MOR" /></div>
+              <div>
+                <span class="tag">MOR</span>
+                <h3>Garrafas Térmicas</h3>
+                <p>Vários modelos de Garrafas Térmicas</p>
+              </div>
+            </li>
+            <li class="catalog-item" data-brand="ceraflame">
+              <div class="catalog-media"><img src="assets/img/web/marca-moquequeira.webp" width="720" height="540" loading="lazy" alt="Moquequeira Ceraflame" /></div>
+              <div>
+                <span class="tag">Ceraflame</span>
+                <h3>Moquequeira</h3>
+                <p>Moquequeira</p>
+              </div>
+            </li>
+            <li class="catalog-item" data-brand="oxford">
+              <div class="catalog-media"><img src="assets/img/web/marca-canecas.webp" width="720" height="540" loading="lazy" alt="Canecas de porcelana Oxford" /></div>
+              <div>
+                <span class="tag">Oxford</span>
+                <h3>Canecas de Porcelanas</h3>
+                <p>Canecas de Porcelanas</p>
+              </div>
+            </li>
+            <li class="catalog-item" data-brand="oxford">
+              <div class="catalog-media"><img src="assets/img/web/marca-cumbucas.webp" width="720" height="540" loading="lazy" alt="Cumbucas de porcelana Oxford" /></div>
+              <div>
+                <span class="tag">Oxford</span>
+                <h3>Cumbucas</h3>
+                <p>Cumbucas de Porcelanas</p>
+              </div>
+            </li>
+            <li class="catalog-item" data-brand="mor">
+              <div class="catalog-media"><img src="assets/img/web/marca-linhachurrasco.webp" width="720" height="540" loading="lazy" alt="Linha Churrasco MOR com espetos, grelhas e tábuas" /></div>
+              <div>
+                <span class="tag">MOR</span>
+                <h3>Linha Churrasco</h3>
+                <p>Linha para Churrasco, espetos, grelhas, tabuas de carnes.</p>
+              </div>
+            </li>
+          </ul>
+          <p class="catalog-status visually-hidden" aria-live="polite" data-catalog-status></p>
         </div>
-        <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
-          <div class="row no-gutters">
-            <div class="col-lg-3 col-md-4">
-              <div class="gallery-item">
-                <a
-                  href="assets/img/gallery/assadeiras.jpg"
-                  class="venobox"
-                  data-gall="gallery-item"
-                >
-                  <img
-                    src="assets/img/gallery/assadeiras.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
-                </a>
+      </section>
+
+      <!-- ======= Gallery ======= -->
+      <section id="gallery" class="section gallery" aria-labelledby="gallery-title">
+        <div class="wrap">
+          <h2 id="gallery-title" class="section-title">Nossos produtos</h2>
+        </div>
+        <ul class="gallery-grid" data-gallery>
+          <li><a href="assets/img/web/produto-assadeiras.webp" data-lightbox><img src="assets/img/web/produto-assadeiras.webp" width="800" height="800" loading="lazy" alt="Assadeiras" /></a></li>
+          <li><a href="assets/img/web/produto-bulecafe.webp" data-lightbox><img src="assets/img/web/produto-bulecafe.webp" width="800" height="800" loading="lazy" alt="Bule de café" /></a></li>
+          <li><a href="assets/img/web/produto-triturador.webp" data-lightbox><img src="assets/img/web/produto-triturador.webp" width="800" height="800" loading="lazy" alt="Triturador" /></a></li>
+          <li><a href="assets/img/web/produto-panela_inox.webp" data-lightbox><img src="assets/img/web/produto-panela_inox.webp" width="800" height="800" loading="lazy" alt="Panela de inox" /></a></li>
+          <li><a href="assets/img/web/produto-panelas_cera02.webp" data-lightbox><img src="assets/img/web/produto-panelas_cera02.webp" width="800" height="800" loading="lazy" alt="Panelas Ceraflame" /></a></li>
+          <li><a href="assets/img/web/produto-pipoqueira.webp" data-lightbox><img src="assets/img/web/produto-pipoqueira.webp" width="800" height="800" loading="lazy" alt="Pipoqueira" /></a></li>
+          <li><a href="assets/img/web/produto-condimentos.webp" data-lightbox><img src="assets/img/web/produto-condimentos.webp" width="800" height="800" loading="lazy" alt="Porta-condimentos" /></a></li>
+          <li><a href="assets/img/web/produto-grelhas.webp" data-lightbox><img src="assets/img/web/produto-grelhas.webp" width="800" height="800" loading="lazy" alt="Grelhas" /></a></li>
+        </ul>
+      </section>
+
+      <!-- ======= Recipes ======= -->
+      <section id="specials" class="section recipes" aria-labelledby="recipes-title">
+        <div class="wrap">
+          <h2 id="recipes-title" class="section-title">Receitas feitas com todo amor</h2>
+          <div class="recipes-layout" data-tabs>
+            <div class="tab-list" role="tablist" aria-label="Tipos de receita" hidden>
+              <button type="button" role="tab" id="tab-btn-1" aria-controls="tab-1" aria-selected="true">Receita Vegetariana</button>
+              <button type="button" role="tab" id="tab-btn-2" aria-controls="tab-2" aria-selected="false" tabindex="-1">Comidas Grelhadas</button>
+              <button type="button" role="tab" id="tab-btn-3" aria-controls="tab-3" aria-selected="false" tabindex="-1">Comidas Asiáticas</button>
+              <button type="button" role="tab" id="tab-btn-4" aria-controls="tab-4" aria-selected="false" tabindex="-1">Comidas Mineiras</button>
+              <button type="button" role="tab" id="tab-btn-5" aria-controls="tab-5" aria-selected="false" tabindex="-1">Comidas Mexicanas</button>
+            </div>
+
+            <div class="tab-panel" id="tab-1" role="tabpanel" aria-labelledby="tab-btn-1">
+              <figure class="recipe-figure">
+                <img src="assets/img/web/receita-vegetariana.webp" width="800" height="600" loading="lazy" alt="Batata-doce frita" />
+                <figcaption>Deliciosas Receitas</figcaption>
+              </figure>
+              <div class="recipe-body">
+                <h3>Comidas Vegetarianas</h3>
+                <p class="recipe-sub">Compartilhando as melhores receitas</p>
+                <ul class="video-list">
+                  <li><a href="https://youtu.be/YJOPQcdDtoU" data-video="YJOPQcdDtoU" data-video-title="Croquete com Arroz e Queijo"><img src="https://i.ytimg.com/vi/YJOPQcdDtoU/mqdefault.jpg" width="320" height="180" loading="lazy" alt="" /><span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span><span class="video-name">Croquete com Arroz e Queijo</span></a></li>
+                  <li><a href="https://youtu.be/6w8jWWvAMdA" data-video="6w8jWWvAMdA" data-video-title="Macarrão Recheado"><img src="https://i.ytimg.com/vi/6w8jWWvAMdA/mqdefault.jpg" width="320" height="180" loading="lazy" alt="" /><span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span><span class="video-name">Macarrão Recheado</span></a></li>
+                </ul>
               </div>
             </div>
-            <div class="col-lg-3 col-md-4">
-              <div class="gallery-item">
-                <a
-                  href="assets/img/gallery/buleCafe.png"
-                  class="venobox"
-                  data-gall="gallery-item"
-                >
-                  <img
-                    src="assets/img/gallery/buleCafe.png"
-                    alt=""
-                    class="img-fluid"
-                  />
-                </a>
+
+            <div class="tab-panel" id="tab-2" role="tabpanel" aria-labelledby="tab-btn-2">
+              <figure class="recipe-figure">
+                <img src="assets/img/web/receita-grelhados.webp" width="800" height="600" loading="lazy" alt="Churrasqueira Gengiskan de ferro fundido" />
+                <figcaption>Deliciosas Receitas</figcaption>
+              </figure>
+              <div class="recipe-body">
+                <h3>Comidas Grelhadas</h3>
+                <p class="recipe-sub">Compartilhando as melhores receitas</p>
+                <ul class="video-list">
+                  <li><span class="video-pending">Atribuir</span></li>
+                </ul>
               </div>
             </div>
-            <div class="col-lg-3 col-md-4">
-              <div class="gallery-item">
-                <a
-                  href="assets/img/gallery/grelhas.jpg"
-                  class="venobox"
-                  data-gall="gallery-item"
-                >
-                  <img
-                    src="assets/img/gallery/grelhas.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
-                </a>
+
+            <div class="tab-panel" id="tab-3" role="tabpanel" aria-labelledby="tab-btn-3">
+              <figure class="recipe-figure">
+                <img src="assets/img/web/receita-asiatica.webp" width="800" height="600" loading="lazy" alt="Panelas esmaltadas" />
+                <figcaption>Deliciosas Receitas</figcaption>
+              </figure>
+              <div class="recipe-body">
+                <h3>Comidas Asiáticas</h3>
+                <p class="recipe-sub">Compartilhando as melhores receitas</p>
+                <ul class="video-list">
+                  <li><a href="https://youtu.be/kysMrGEcrjY" data-video="kysMrGEcrjY" data-video-title="Como fazer Gyoza"><img src="https://i.ytimg.com/vi/kysMrGEcrjY/mqdefault.jpg" width="320" height="180" loading="lazy" alt="" /><span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span><span class="video-name">Como fazer Gyoza</span></a></li>
+                </ul>
               </div>
             </div>
-            <div class="col-lg-3 col-md-4">
-              <div class="gallery-item">
-                <a
-                  href="assets/img/gallery/triturador.jpg"
-                  class="venobox"
-                  data-gall="gallery-item"
-                >
-                  <img
-                    src="assets/img/gallery/triturador.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
-                </a>
+
+            <div class="tab-panel" id="tab-4" role="tabpanel" aria-labelledby="tab-btn-4">
+              <figure class="recipe-figure">
+                <img src="assets/img/web/receita-mineira.webp" width="800" height="600" loading="lazy" alt="Panela de ferro mineira" />
+                <figcaption>Deliciosas Receitas</figcaption>
+              </figure>
+              <div class="recipe-body">
+                <h3>Comidas Mineiras</h3>
+                <p class="recipe-sub">Compartilhando as melhores receitas</p>
+                <ul class="video-list">
+                  <li><a href="https://youtu.be/Y-v-i9qESP4" data-video="Y-v-i9qESP4" data-video-title="Tutu à moda Mineira"><img src="https://i.ytimg.com/vi/Y-v-i9qESP4/mqdefault.jpg" width="320" height="180" loading="lazy" alt="" /><span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span><span class="video-name">Tutu à moda Mineira</span></a></li>
+                </ul>
               </div>
             </div>
-            <div class="col-lg-3 col-md-4">
-              <div class="gallery-item">
-                <a
-                  href="assets/img/gallery/panela_inox.jpg"
-                  class="venobox"
-                  data-gall="gallery-item"
-                >
-                  <img
-                    src="assets/img/gallery/panela_inox.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-4">
-              <div class="gallery-item">
-                <a
-                  href="assets/img/gallery/panelas_cera02.jpg"
-                  class="venobox"
-                  data-gall="gallery-item"
-                >
-                  <img
-                    src="assets/img/gallery/panelas_cera02.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-4">
-              <div class="gallery-item">
-                <a
-                  href="assets/img/gallery/pipoqueira.jpg"
-                  class="venobox"
-                  data-gall="gallery-item"
-                >
-                  <img
-                    src="assets/img/gallery/pipoqueira.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
-                </a>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-4">
-              <div class="gallery-item">
-                <a
-                  href="assets/img/gallery/condimentos.jpg"
-                  class="venobox"
-                  data-gall="gallery-item"
-                >
-                  <img
-                    src="assets/img/gallery/condimentos.jpg"
-                    alt=""
-                    class="img-fluid"
-                  />
-                </a>
+
+            <div class="tab-panel" id="tab-5" role="tabpanel" aria-labelledby="tab-btn-5">
+              <figure class="recipe-figure">
+                <img src="assets/img/web/receita-mineira.webp" width="800" height="600" loading="lazy" alt="Panela de ferro" />
+                <figcaption>Deliciosas Receitas</figcaption>
+              </figure>
+              <div class="recipe-body">
+                <h3>Comidas Mexicanas</h3>
+                <p class="recipe-sub">Compartilhando as melhores receitas</p>
+                <ul class="video-list">
+                  <li><a href="https://youtu.be/cas0a-hlQGk" data-video="cas0a-hlQGk" data-video-title="Três Receitas Mexicanas"><img src="https://i.ytimg.com/vi/cas0a-hlQGk/mqdefault.jpg" width="320" height="180" loading="lazy" alt="" /><span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span><span class="video-name">Três Receitas Mexicanas</span></a></li>
+                </ul>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <!-- End Gallery Section -->
-      <!-- ======= Specials Section ======= -->
-      <section id="specials" class="specials">
-        <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>Receitas</h2>
-            <p>Feito com todo Amor</p>
+
+      <!-- ======= Promotions ======= -->
+      <section id="testimonials" class="section promos" aria-labelledby="promos-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="promos-title" class="section-title">Promoções especiais</h2>
+            <div class="rail-controls" data-rail-controls hidden>
+              <button type="button" class="round-btn" data-rail-prev>
+                <svg class="icon" aria-hidden="true"><use href="#i-left" /></svg>
+                <span class="visually-hidden">Promoção anterior</span>
+              </button>
+              <button type="button" class="round-btn" data-rail-next>
+                <svg class="icon" aria-hidden="true"><use href="#i-right" /></svg>
+                <span class="visually-hidden">Próxima promoção</span>
+              </button>
+            </div>
           </div>
-          <div class="row" data-aos="fade-up" data-aos-delay="100">
-            <div class="col-lg-3">
-              <ul class="nav nav-tabs flex-column">
-                <li class="nav-item">
-                  <a
-                    class="nav-link active show"
-                    data-toggle="tab"
-                    href="#tab-1"
-                    >Receita Vegetariana</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" data-toggle="tab" href="#tab-2"
-                    >Comidas Grelhadas</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" data-toggle="tab" href="#tab-3"
-                    >Comidas Asiáticas</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" data-toggle="tab" href="#tab-4"
-                    >Comidas Mineiras</a
-                  >
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" data-toggle="tab" href="#tab-5"
-                    >Comidas Mexicanas</a
-                  >
-                </li>
-              </ul>
-            </div>
-            <div class="col-lg-9 mt-4 mt-lg-0">
-              <div class="tab-content">
-                <div class="tab-pane active show" id="tab-1">
-                  <div class="row">
-                    <div
-                      class="col-lg-8 details order-2 order-lg-1"
-                      data-aos="zoom-in"
-                      data-aos-delay="200"
-                    >
-                      <h3>Comidas Vegetarianas</h3>
-                      <p class="font-italic">
-                        Compartilhando as melhores receitas
-                      </p>
-                      <p>
-                        <a
-                          href="https://youtu.be/YJOPQcdDtoU"
-                          class="venobox play-btn"
-                          data-vbtype="video"
-                          data-autoplay="true"
-                          >Croquete com Arroz e Queijo</a
-                        >
-                      </p>
-                      <p>
-                        <a
-                          href="https://youtu.be/6w8jWWvAMdA"
-                          class="venobox play-btn"
-                          data-vbtype="video"
-                          data-autoplay="true"
-                          >Macarrão Recheado</a
-                        >
-                      </p>
-                    </div>
-                    <div class="col-lg-4 text-center order-1 order-lg-2">
-                      <img
-                        src="assets/img/bata doce frita.jpg"
-                        alt=""
-                        class="img-fluid"
-                      />
-                      <h4><a href="">Deliciosas Receitas</a></h4>
-                    </div>
-                  </div>
-                </div>
-                <div class="tab-pane" id="tab-2">
-                  <div class="row">
-                    <div
-                      class="col-lg-8 details order-2 order-lg-1"
-                      data-aos="zoom-in"
-                      data-aos-delay="200"
-                    >
-                      <h3>Comidas Grelhadas</h3>
-                      <p class="font-italic">
-                        Compartilhando as melhores receitas
-                      </p>
-                      <a
-                        href=""
-                        class="venobox play-btn"
-                        data-vbtype="video"
-                        data-autoplay="true"
-                        >Atribuir</a
-                      >
-                    </div>
-                    <div class="col-lg-4 text-center order-1 order-lg-2">
-                      <img
-                        src="assets/img/Gengiskhan.jpg"
-                        alt=""
-                        class="img-fluid"
-                      />
-                      <h4><a href="">Deliciosas Receitas</a></h4>
-                    </div>
-                  </div>
-                </div>
-                <div class="tab-pane" id="tab-3">
-                  <div class="row">
-                    <div
-                      class="col-lg-8 details order-2 order-lg-1"
-                      data-aos="zoom-in"
-                      data-aos-delay="200"
-                    >
-                      <h3>Comidas Asiáticas</h3>
-                      <p class="font-italic">
-                        Compartilhando as melhores receitas
-                      </p>
-                      <a
-                        href="https://youtu.be/kysMrGEcrjY"
-                        class="venobox play-btn"
-                        data-vbtype="video"
-                        data-autoplay="true"
-                        >Como fazer Gyoza</a
-                      >
-                    </div>
-                    <div class="col-lg-4 text-center order-1 order-lg-2">
-                      <img
-                        src="assets/img/panelasesmaltadas.jpg"
-                        alt=""
-                        class="img-fluid"
-                      />
-                      <h4><a href="">Deliciosas Receitas</a></h4>
-                    </div>
-                  </div>
-                </div>
-                <div class="tab-pane" id="tab-4">
-                  <div class="row">
-                    <div
-                      class="col-lg-8 details order-2 order-lg-1"
-                      data-aos="zoom-in"
-                      data-aos-delay="200"
-                    >
-                      <h3>Comidas Mineiras</h3>
-                      <p class="font-italic">
-                        Compartilhando as melhores receitas
-                      </p>
-                      <a
-                        href="https://youtu.be/Y-v-i9qESP4"
-                        class="venobox play-btn"
-                        data-vbtype="video"
-                        data-autoplay="true"
-                        >Tutu à moda Mineira</a
-                      >
-                    </div>
-                    <div class="col-lg-4 text-center order-1 order-lg-2">
-                      <img
-                        src="assets/img/panelaferro.jpg"
-                        alt=""
-                        class="img-fluid"
-                      />
-                      <h4><a href="">Deliciosas Receitas</a></h4>
-                    </div>
-                  </div>
-                </div>
-                <div class="tab-pane" id="tab-5">
-                  <div class="row">
-                    <div
-                      class="col-lg-8 details order-2 order-lg-1"
-                      data-aos="zoom-in"
-                      data-aos-delay="200"
-                    >
-                      <h3>Comidas Mexicanas</h3>
-                      <p class="font-italic">
-                        Compartilhando as melhores receitas
-                      </p>
-                      <a
-                        href="https://youtu.be/cas0a-hlQGk"
-                        class="venobox play-btn"
-                        data-vbtype="video"
-                        data-autoplay="true"
-                        >Três Receitas Mexicanas</a
-                      >
-                    </div>
-                    <div class="col-lg-4 text-center order-1 order-lg-2">
-                      <img
-                        src="assets/img/panelaferro.jpg"
-                        alt=""
-                        class="img-fluid"
-                      />
-                      <h4><a href="">Deliciosas Receitas</a></h4>
-                    </div>
-                  </div>
-                </div>
+        </div>
+        <ul class="rail" data-rail tabindex="0" aria-label="Promoções">
+          <li class="promo">
+            <div class="promo-media"><img src="assets/img/web/promo-maquinaguzzo.webp" width="800" height="600" loading="lazy" alt="Picador de carne manual GUZZO" /></div>
+            <h3>Picador ou Moedor de carne</h3>
+            <p>Picador de carne manual Boca 10 da marca GUZZO.</p>
+          </li>
+          <li class="promo">
+            <div class="promo-media"><img src="assets/img/web/promo-gengiskhan.webp" width="800" height="600" loading="lazy" alt="Churrasqueira Gengiskan de ferro fundido redonda" /></div>
+            <h3>Churrasqueira Gengiskan</h3>
+            <p>Churrasqueira Gengiskan De Ferro Fundido Redonda.</p>
+          </li>
+          <li class="promo">
+            <div class="promo-media"><img src="assets/img/web/promo-panelaferro.webp" width="800" height="600" loading="lazy" alt="Panelas de ferro mineiras" /></div>
+            <h3>Panelas de Ferro Mineira</h3>
+            <p>Panelas de ferro com revestimento protetor totalmente atóxico.</p>
+          </li>
+          <li class="promo">
+            <div class="promo-media"><img src="assets/img/web/promo-panelapressao.webp" width="800" height="600" loading="lazy" alt="Panela de pressão antiaderente" /></div>
+            <h3>Panelas de Pressão</h3>
+            <p>Panela de Pressão com cinco camadas antiaderentes.</p>
+          </li>
+          <li class="promo">
+            <div class="promo-media"><img src="assets/img/web/promo-panelasesmaltadas.webp" width="800" height="600" loading="lazy" alt="Jogo de panelas esmaltadas coloridas" /></div>
+            <h3>Panelas Esmaltadas</h3>
+            <p>Jogos de Panelas Esmaltadas moderna e estilosa, várias cores.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ======= Location ======= -->
+      <section id="contact" class="section location" aria-labelledby="location-title">
+        <div class="wrap location-grid">
+          <div class="location-copy">
+            <h2 id="location-title" class="section-title">Nosso endereço</h2>
+            <dl class="info-list">
+              <div>
+                <dt><svg class="icon" aria-hidden="true"><use href="#i-pin" /></svg>Localização</dt>
+                <dd>Rua Padre Biággio Simonetti, Nr 671 – Fraiburgo – SC, Brasil</dd>
               </div>
-            </div>
+              <div>
+                <dt><svg class="icon" aria-hidden="true"><use href="#i-clock" /></svg>Horário</dt>
+                <dd>
+                  <span class="hours-row"><span>Segunda a sexta</span><span>07h30 às 19h</span></span>
+                  <span class="hours-row"><span>Sábado</span><span>07h30 às 12h</span></span>
+                </dd>
+              </div>
+              <div>
+                <dt><svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>Telefone</dt>
+                <dd><a href="tel:+554932462264">(49) 3246-2264</a></dd>
+              </div>
+              <div>
+                <dt><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>E-mail</dt>
+                <dd><a href="mailto:jeitodecozinha@gmail.com">jeitodecozinha@gmail.com</a></dd>
+              </div>
+            </dl>
+            <a
+              class="btn btn-ink"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Padre%20Bi%C3%A1ggio%20Simonetti%2C%20671%2C%20Fraiburgo%20-%20SC"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg class="icon icon-yellow" aria-hidden="true"><use href="#i-route" /></svg>
+              Traçar rota no Google Maps
+            </a>
+          </div>
+          <div class="map-frame">
+            <iframe
+              title="Mapa com a localização da loja Jeito de Cozinha em Fraiburgo"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3554.233501240163!2d-50.92611308517585!3d-27.022786583080368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94e13bd35e688e45%3A0xbc2c3ba09e3bf614!2sBalestrin%20Supermarket!5e0!3m2!1sen!2sbr!4v1595733096919!5m2!1sen!2sbr"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
           </div>
         </div>
       </section>
-      <!-- End Specials Section -->
-      <!-- COMENTADO CODIGO EVENTOS -->
-      <!-- ======= Events Section ======= -->
-      <!-- <section id="events" class="events">
-            <div class="container" data-aos="fade-up">
-            
-              <div class="section-title">
-                <h2>Events</h2>
-                <p>Organize Your Events in our Restaurant</p>
-              </div>
-            
-              <div class="owl-carousel events-carousel" data-aos="fade-up" data-aos-delay="100">
-            
-                <div class="row event-item">
-                  <div class="col-lg-6">
-                    <img src="assets/img/event-birthday.jpg" class="img-fluid" alt="">
-                  </div>
-                  <div class="col-lg-6 pt-4 pt-lg-0 content">
-                    <h3>Birthday Parties</h3>
-                    <div class="price">
-                      <p><span>$189</span></p>
-                    </div>
-                    <p class="font-italic">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                      magna aliqua.
-                    </p>
-                    <ul>
-                      <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                      <li><i class="icofont-check-circled"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
-                      <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                    </ul>
-                    <p>
-                      Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-                      velit esse cillum dolore eu fugiat nulla pariatur
-                    </p>
-                  </div>
-                </div>
-            
-                <div class="row event-item">
-                  <div class="col-lg-6">
-                    <img src="assets/img/event-private.jpg" class="img-fluid" alt="">
-                  </div>
-                  <div class="col-lg-6 pt-4 pt-lg-0 content">
-                    <h3>Private Parties</h3>
-                    <div class="price">
-                      <p><span>$290</span></p>
-                    </div>
-                    <p class="font-italic">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                      magna aliqua.
-                    </p>
-                    <ul>
-                      <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                      <li><i class="icofont-check-circled"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
-                      <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                    </ul>
-                    <p>
-                      Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-                      velit esse cillum dolore eu fugiat nulla pariatur
-                    </p>
-                  </div>
-                </div>
-            
-                <div class="row event-item">
-                  <div class="col-lg-6">
-                    <img src="assets/img/event-custom.jpg" class="img-fluid" alt="">
-                  </div>
-                  <div class="col-lg-6 pt-4 pt-lg-0 content">
-                    <h3>Custom Parties</h3>
-                    <div class="price">
-                      <p><span>$99</span></p>
-                    </div>
-                    <p class="font-italic">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                      magna aliqua.
-                    </p>
-                    <ul>
-                      <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                      <li><i class="icofont-check-circled"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
-                      <li><i class="icofont-check-circled"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                    </ul>
-                    <p>
-                      Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-                      velit esse cillum dolore eu fugiat nulla pariatur
-                    </p>
-                  </div>
-                </div>
-            
-              </div>
-            
-            </div>
-            </section><!-- End Events Section -->
-      <!-- FIM SEÇÃO COMENTADA -->
-      <!-- ======= Testimonials Section ======= -->
-      <section id="testimonials" class="testimonials section-bg">
-        <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>Especial</h2>
-            <p>Promoções</p>
-          </div>
-          <div
-            class="owl-carousel testimonials-carousel"
-            data-aos="zoom-in"
-            data-aos-delay="100"
-          >
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Picador de carne manual Boca 10 da marca GUZZO.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img
-                src="assets/img/testimonials/maquinaguzzo.jpg"
-                class="testimonial-img"
-                alt=""
-              />
-              <h3>Picador ou Moedor de carne</h3>
-            </div>
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Churrasqueira Gengiskan De Ferro Fundido Redonda.
-              </p>
-              <img
-                src="assets/img/testimonials/Gengiskhan.jpg"
-                class="testimonial-img"
-                alt=""
-              />
-              <h3>Churrasqueira Gengiskan</h3>
-            </div>
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Panelas de ferro com revestimento protetor totalmente atóxico.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img
-                src="assets/img/testimonials/panelaferro.jpg"
-                class="testimonial-img"
-                alt=""
-              />
-              <h3>Panelas de Ferro Mineira</h3>
-            </div>
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Panela de Pressão com cinco camadas antiaderentes.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img
-                src="assets/img/testimonials/panelapressao.jpg"
-                class="testimonial-img"
-                alt=""
-              />
-              <h3>Panelas de Pressão</h3>
-            </div>
-            <div class="testimonial-item">
-              <p>
-                <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                Jogos de Panelas Esmaltadas moderna e estilosa, várias cores.
-                <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-              </p>
-              <img
-                src="assets/img/testimonials/panelasesmaltadas.jpg"
-                class="testimonial-img"
-                alt=""
-              />
-              <h3>Panelas Esmaltadas</h3>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Testimonials Section -->
-      <!-- ======= Chefs Section ======= -->
-      <!-- <section id="chefs" class="chefs">
-        <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>Time</h2>
-            <p>Como podemos ajudar?</p>
-          </div>
-          <div class="row">
-            <div class="col-lg-4 col-md-6">
-              <div class="member" data-aos="zoom-in" data-aos-delay="100">
-                <img
-                  src="assets/img/chefs/Eliane.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Srta. Eliane</h4>
-                    <span>Simpática</span>
-                  </div>
-                  <div class="social">
-                    <a href=""><i class="icofont-facebook"></i></a>
-                    <a href=""><i class="icofont-instagram"></i></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6">
-              <div class="member" data-aos="zoom-in" data-aos-delay="200">
-                <img
-                  src="assets/img/chefs/Ivalino.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Sr. Ivalino</h4>
-                    <span>Gentileza</span>
-                  </div>
-                  <div class="social">
-                    <a href=""><i class="icofont-facebook"></i></a>
-                    <a href=""><i class="icofont-instagram"></i></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6">
-              <div class="member" data-aos="zoom-in" data-aos-delay="300">
-                <img
-                  src="assets/img/chefs/Santina.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Dona Santina</h4>
-                    <span>Carinhosa</span>
-                  </div>
-                  <div class="social">
-                    <a href=""><i class="icofont-facebook"></i></a>
-                    <a href=""><i class="icofont-instagram"></i></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section> -->
-      <!-- End Chefs Section -->
-      <!-- ======= Contact Section ======= -->
-      <section id="contact" class="contact">
-        <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>Localização</h2>
-            <p>Nosso Endereço</p>
-          </div>
-        </div>
-        <div data-aos="fade-up">
-          <iframe
-            style="border: 0; width: 100%; height: 350px"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3554.233501240163!2d-50.92611308517585!3d-27.022786583080368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94e13bd35e688e45%3A0xbc2c3ba09e3bf614!2sBalestrin%20Supermarket!5e0!3m2!1sen!2sbr!4v1595733096919!5m2!1sen!2sbr"
-            frameborder="0"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <div class="container" data-aos="fade-up">
-          <div class="row mt-5">
-            <div class="col-lg-3">
-              <div class="info">
-                <div class="email">
-                  <i class="icofont-google-map"></i>
-                  <h4>Localização:</h4>
-                  <p>
-                    Rua Padre Biággio Simonetti, Nr 671 - Fraiburgo - SC, Brasil
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3">
-              <div class="info">
-                <div class="email">
-                  <i class="icofont-envelope"></i>
-                  <h4>E-mail:</h4>
-                  <p>jeitodecozinha@gmail.com</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3">
-              <div class="info">
-                <div class="email">
-                  <i class="icofont-clock-time icofont-rotate-90"></i>
-                  <h4>Horário:</h4>
-                  <p>
-                    Segunda-Sexta:<br />
-                    07:30 AM - 19:00 PM
-                    <br />
-                    Sábado: <br />
-                    07:30 AM - 12:00 AM
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3">
-              <div class="info">
-                <div class="email">
-                  <i class="icofont-phone"></i>
-                  <h4>Telefone:</h4>
-                  <p>(49) 3246-2264</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- End Contact Section -->
-      <!-- ======= Book A Table Section ======= -->
-      <section id="book-a-table" class="book-a-table">
-        <div class="container" data-aos="fade-up">
-          <div class="section-title">
-            <h2>Contato</h2>
-            <p>Envie uma Mensagem</p>
+
+      <!-- ======= Contact (WhatsApp) ======= -->
+      <section id="book-a-table" class="section contact" aria-labelledby="contact-title">
+        <div class="wrap contact-grid">
+          <div class="contact-copy">
+            <h2 id="contact-title" class="section-title">Envie uma mensagem</h2>
+            <p>
+              Escreva o que você procura e a gente responde pelo WhatsApp. Se
+              preferir, ligue ou mande um e-mail.
+            </p>
+            <ul class="contact-direct">
+              <li>
+                <a href="https://wa.me/5549999824496" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                  (49) 99982-4496
+                </a>
+              </li>
+              <li>
+                <a href="tel:+554932462264">
+                  <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+                  (49) 3246-2264
+                </a>
+              </li>
+              <li>
+                <a href="mailto:jeitodecozinha@gmail.com">
+                  <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+                  jeitodecozinha@gmail.com
+                </a>
+              </li>
+            </ul>
           </div>
           <form
-            action="src/form/send_email.py"
-            method="post"
-            role="form"
-            class="php-email-form"
-            data-aos="fade-up"
-            data-aos-delay="100"
+            class="message-form"
+            action="https://wa.me/5549999824496"
+            method="get"
+            target="_blank"
+            data-wa-form
           >
-            <div class="form-row">
-              <div class="col-lg-4 col-md-6 form-group">
-                <input
-                  type="text"
-                  name="name"
-                  class="form-control"
-                  id="name"
-                  placeholder="Nome Completo"
-                  data-rule="minlen:4"
-                  data-msg="Informe seu nome Completo"
-                />
-                <div class="validate"></div>
-              </div>
-              <div class="col-lg-4 col-md-6 form-group">
-                <input
-                  type="email"
-                  class="form-control"
-                  name="email"
-                  id="email"
-                  placeholder="E-mail"
-                  data-rule="email"
-                  data-msg="Informe um e-mail válido"
-                />
-                <div class="validate"></div>
-              </div>
-              <div class="col-lg-4 col-md-6 form-group">
-                <input
-                  type="text"
-                  class="form-control"
-                  name="phone"
-                  id="phone"
-                  placeholder="Celular"
-                  data-rule="minlen:4"
-                  data-msg="Informe um número de Celular"
-                />
-                <div class="validate"></div>
-              </div>
-              <!--<div class="col-lg-4 col-md-6 form-group">
-                        <input type="text" name="date" class="form-control" id="date" placeholder="Data" data-rule="minlen:4" data-msg="Please enter at least 4 chars">
-                        <div class="validate"></div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 form-group">
-                        <input type="text" class="form-control" name="time" id="time" placeholder="Time" data-rule="minlen:4" data-msg="Please enter at least 4 chars">
-                        <div class="validate"></div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 form-group">
-                        <input type="number" class="form-control" name="people" id="people" placeholder="# of people" data-rule="minlen:1" data-msg="Please enter at least 1 chars">
-                        <div class="validate"></div>
-                        </div>-->
+            <div class="field">
+              <label for="name">Seu nome</label>
+              <input type="text" id="name" autocomplete="name" maxlength="80" required aria-describedby="name-error" />
+              <p class="field-error" id="name-error" hidden>Informe seu nome para a gente saber com quem está falando.</p>
             </div>
-            <div class="form-group">
-              <textarea
-                class="form-control"
-                name="message"
-                rows="5"
-                placeholder="Mensagem"
-              ></textarea>
-              <div class="validate"></div>
+            <div class="field">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="text" rows="5" maxlength="1000" required aria-describedby="message-error" placeholder="Ex.: Vocês têm panela de ferro de 5 litros?"></textarea>
+              <p class="field-error" id="message-error" hidden>Escreva sua mensagem antes de enviar.</p>
             </div>
-            <div class="mb-3">
-              <div class="loading">Carregando</div>
-              <div class="error-message"></div>
-              <div class="sent-message">
-                Sua mensagem foi enviada. Nós retornaremos o mais breve
-                possível. Obrigado!
-              </div>
-            </div>
-            <div class="text-center"><button type="submit">Enviar</button></div>
+            <button type="submit" class="btn btn-ink btn-block">
+              <svg class="icon icon-yellow" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+              Enviar pelo WhatsApp
+            </button>
+            <p class="form-note">Abre o WhatsApp com a mensagem pronta. Nada é enviado sem a sua confirmação.</p>
           </form>
         </div>
       </section>
-      <!-- End Book A Table Section -->
     </main>
-    <!-- End #main -->
+
     <!-- ======= Footer ======= -->
-    <footer id="footer">
-      <div class="footer-top">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-4 col-md-6">
-              <div class="footer-info">
-                <h3>Jeito de Cozinha</h3>
-                <p>
-                  Rua Padre Biággio Simonetti, Nr 671 <br />
-                  Fraiburgo - SC, Brasil<br /><br />
-                  <strong>Telefone:</strong> (49) 3246-2264<br />
-                  <strong>E-mail:</strong> jeitodecozinha@gmail.com<br />
-                </p>
-                <div class="social-links mt-3">
-                  <a href="#" class="youtube"><i class="bx bxl-youtube"></i></a>
-                  <a
-                    href="https://www.facebook.com/jeitodecozinha"
-                    class="facebook"
-                    ><i class="bx bxl-facebook"></i
-                  ></a>
-                  <a
-                    href="https://www.instagram.com/jeitodecozinha"
-                    class="instagram"
-                    ><i class="bx bxl-instagram"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 footer-links">
-              <h4>Links Úteis</h4>
-              <ul>
-                <li>
-                  <i class="bx bx-chevron-right"></i> <a href="#">Home</a>
-                </li>
-                <li>
-                  <i class="bx bx-chevron-right"></i>
-                  <a href="#about">Sobre Nós</a>
-                </li>
-                <li>
-                  <i class="bx bx-chevron-right"></i>
-                  <a href="#">Termos de Serviço</a>
-                </li>
-                <li>
-                  <i class="bx bx-chevron-right"></i>
-                  <a href="#">Política de Privacidade</a>
-                </li>
-              </ul>
-            </div>
-            <div class="col-lg-4 col-md-6 footer-newsletter">
-              <h4>Informativos</h4>
-              <p>
-                Preencha nosso formulário e recebe os portifólios de novidades
-              </p>
-              <form action="" method="post">
-                <input type="email" name="email" /><input
-                  type="submit"
-                  value="Inscreva-se"
-                />
-              </form>
-            </div>
-          </div>
+    <footer id="footer" class="site-footer">
+      <div class="wrap footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/web/selo-160.webp" width="96" height="96" alt="Jeito de Cozinha Mercado" loading="lazy" />
+          <p>
+            Rua Padre Biággio Simonetti, Nr 671<br />
+            Fraiburgo – SC, Brasil
+          </p>
+          <p>
+            <a href="tel:+554932462264">(49) 3246-2264</a><br />
+            <a href="mailto:jeitodecozinha@gmail.com">jeitodecozinha@gmail.com</a>
+          </p>
+        </div>
+        <nav class="footer-nav" aria-label="Rodapé">
+          <h2>Links úteis</h2>
+          <ul>
+            <li><a href="#main">Home</a></li>
+            <li><a href="#about">Sobre nós</a></li>
+            <li><a href="#menu">Marcas</a></li>
+            <li><a href="#gallery">Produtos</a></li>
+            <li><a href="#specials">Receitas</a></li>
+            <li><a href="#testimonials">Promoções</a></li>
+            <li><a href="#contact">Localização</a></li>
+          </ul>
+        </nav>
+        <div class="footer-social">
+          <h2>Siga a gente</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/jeitodecozinha" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram" /></svg>Instagram</a></li>
+            <li><a href="https://www.facebook.com/jeitodecozinha" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-facebook" /></svg>Facebook</a></li>
+            <li><a href="https://wa.me/5549999824496" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>WhatsApp</a></li>
+          </ul>
         </div>
       </div>
-      <div class="container">
-        <div class="copyright">
-          &copy; Copyright <strong><span>Jeito de Cozinha</span></strong
-          >. Todos os direitos Reservados
-        </div>
-        <div class="credits">
-          <!-- All the links in the footer should remain intact. -->
-          <!-- You can delete the links only if you purchased the pro version. -->
-          <!-- Licensing information: https://bootstrapmade.com/license/ -->
-          <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/restaurantly-restaurant-template/ -->
-          Designed by Jeito de Cozinha
-        </div>
+      <div class="wrap footer-base">
+        <p>&copy; <span data-year>2026</span> <strong>Jeito de Cozinha</strong>. Todos os direitos reservados.</p>
+        <p>Designed by Jeito de Cozinha</p>
       </div>
     </footer>
-    <!-- End Footer -->
-    <div id="preloader"></div>
-    <a href="#" class="back-to-top"><i class="bx bx-up-arrow-alt"></i></a>
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/jquery/jquery.min.js"></script>
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
-    <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/venobox/venobox.min.js"></script>
-    <script src="assets/vendor/aos/aos.js"></script>
-    <!-- Template Main JS File -->
-    <script src="assets/js/main.js"></script>
+
+    <a
+      class="wa-float"
+      href="https://wa.me/5549999824496?text=Ol%C3%A1!%20Entre%20em%20contato%20com%20a%20loja%20Jeito%20de%20Cozinha."
+      target="_blank"
+      rel="noopener"
+    >
+      <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+      <span class="visually-hidden">Chamar no WhatsApp</span>
+    </a>
+    <a href="#main" class="back-to-top" data-back-to-top>
+      <svg class="icon" aria-hidden="true"><use href="#i-up" /></svg>
+      <span class="visually-hidden">Voltar ao topo</span>
+    </a>
+
+    <!-- Lightbox de produtos -->
+    <dialog class="lightbox" data-lightbox-dialog aria-label="Foto do produto">
+      <figure>
+        <img alt="" data-lightbox-img />
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+      <button type="button" class="round-btn lightbox-prev" data-lightbox-prev>
+        <svg class="icon" aria-hidden="true"><use href="#i-left" /></svg>
+        <span class="visually-hidden">Foto anterior</span>
+      </button>
+      <button type="button" class="round-btn lightbox-next" data-lightbox-next>
+        <svg class="icon" aria-hidden="true"><use href="#i-right" /></svg>
+        <span class="visually-hidden">Próxima foto</span>
+      </button>
+      <button type="button" class="round-btn dialog-close" data-dialog-close>
+        <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+        <span class="visually-hidden">Fechar</span>
+      </button>
+    </dialog>
+
+    <!-- Player de vídeo -->
+    <dialog class="video-dialog" data-video-dialog aria-label="Vídeo">
+      <div class="video-frame" data-video-frame></div>
+      <button type="button" class="round-btn dialog-close" data-dialog-close>
+        <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+        <span class="visually-hidden">Fechar vídeo</span>
+      </button>
+    </dialog>
   </body>
 </html>
